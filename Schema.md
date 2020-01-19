@@ -7,6 +7,7 @@ Backend Tables
 |    `username`     |   string   | not null, unique, indexed |
 | `password digest` |   string   | not null |
 |  `session_token`  |   string   | not null, unique, indexed |
+|  `balance`        | integer    | not null, default: 1000 |
 |    `date`   |  datetime  | not null |
 
 * index on username, unique: true
