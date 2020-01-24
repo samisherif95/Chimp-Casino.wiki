@@ -1,10 +1,7 @@
 # Incomplete
 
 * Slots Logic
-* Lobby
-* Chat 
-* Websockets integration
-* At least one lobby in action
+
 * BJ Frontend
 * Poker Frontend
 * Slots FrontEnd
@@ -16,6 +13,10 @@
 * Game Floor
 * Poker Logic
 * BJ Logic
+* Lobby
+* At least one lobby in action
+* Chat 
+* Websockets integration
 
 # Extras
 
