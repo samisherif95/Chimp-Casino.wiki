@@ -1,7 +1,7 @@
 # Incomplete
 
+* ### Getting Things to work together
 * Slots Logic
-
 * BJ Frontend
 * Poker Frontend
 * Slots FrontEnd
